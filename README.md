@@ -182,7 +182,7 @@ Presentation Layer
 1. Clone the repository.
 
 ```
-git clone <repository-url>
+git clone https://github.com/Hemalatha267/BrainBridgeJavaProject.git
 ```
 
 2. Open the project in IntelliJ IDEA.
